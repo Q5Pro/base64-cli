@@ -1,0 +1,15 @@
+[package]
+name = "base64-cli"
+version = "1.0.0"
+edition = "2021"
+description = "A from-scratch Base64 encoder/decoder CLI tool"
+license = "MIT"
+
+[[bin]]
+name = "base64-cli"
+path = "src/main.rs"
+
+[dependencies]
+
+[profile.release]
+opt-level = 3
